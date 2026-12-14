@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-five-theta-20.vercel.app/sitemap.xml
