@@ -1,0 +1,204 @@
+{
+  "site": {
+    "title": "Suhana M | Software Developer",
+    "description": "Portfolio of Suhana M, Computer Science student and software developer."
+  },
+  "personal": {
+    "name": "Suhana M",
+    "professionalTitle": "Software Developer",
+    "objective": "I am a Final-Year Computer Science undergraduate with a keen interest in Web Development, Digital Marketing, and Technical Documentation. I enjoy exploring emerging technologies, creating engaging digital experiences, organizing technical information, and approaching challenges through logical and creative thinking. With adaptability, attention to detail, and a strong willingness to learn, I aim to apply my knowledge in practical environments, explore diverse professional opportunities, and contribute meaningfully to innovative projects.",
+    "careerGoal": "My goal is to build a meaningful career where technology, creativity, and analytical thinking come together. I aspire to contribute to impactful digital solutions, continuously strengthen my professional capabilities, and embrace opportunities that allow me to learn, innovate, and grow while adding value to the organization I work with.",
+    "email": "suhanamansoor2007@gmail.com",
+    "phone": "+91 80159 81036",
+    "linkedin": "https://www.linkedin.com/in/suhana-m-7176b3386",
+    "github": "https://github.com/Suhana-6",
+    "resume": "/resume.pdf",
+    "profilePhoto": "/profile-photo.jpg"
+  },
+  "navigation": [
+    { "id": "home", "label": "Home" },
+    { "id": "about", "label": "About" },
+    { "id": "education", "label": "Education" },
+    { "id": "skills", "label": "Skills" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "certifications", "label": "Certifications" },
+    { "id": "publications", "label": "Publications" },
+    { "id": "presentations", "label": "Presentations" },
+    { "id": "achievements", "label": "Achievements" },
+    { "id": "contact", "label": "Contact" }
+  ],
+  "copy": {
+    "heroKicker": "SOFTWARE DEVELOPMENT PORTFOLIO",
+    "heroSummary": "Focused on developing practical software and intuitive digital experiences.",
+    "heroTagline": "Analytical thinking. Purposeful execution. Continuous growth.",
+    "heroPortraitCaption": "THOUGHTFUL BY DESIGN",
+    "photoPlaceholder": "Add public/profile-photo.jpg and set personal.profilePhoto in portfolio.json.",
+    "heroAction": "View my projects",
+    "aboutEyebrow": "ABOUT ME",
+    "aboutTitle": "A little about me",
+    "aboutDescription": "My approach to technology, problem-solving, and professional growth.",
+    "aboutEducationLabel": "Current education",
+    "aboutFocusLabel": "Areas of Interest",
+    "aboutLanguagesLabel": "Languages",
+    "aboutHobbiesLabel": "Hobbies & Interests",
+    "careerGoalLabel": "Career goal",
+    "educationEyebrow": "ACADEMIC BACKGROUND",
+    "educationTitle": "Education",
+    "skillsEyebrow": "TECHNICAL TOOLKIT",
+    "skillsTitle": "Technical skills",
+    "projectsEyebrow": "SELECTED WORK",
+    "projectsTitle": "Projects",
+    "projectsDescription": "Two web applications deployed online.",
+    "certificationsEyebrow": "CONTINUOUS LEARNING",
+    "certificationsTitle": "Certifications",
+    "publicationsEyebrow": "PUBLISHED WORK",
+    "publicationsTitle": "Publications & book chapters",
+    "presentationsEyebrow": "KNOWLEDGE SHARING",
+    "presentationsTitle": "Conference presentations",
+    "presentationsDescription": "The resume lists these as conference presentations; it does not list published conference papers.",
+    "achievementsEyebrow": "MILESTONES",
+    "achievementsTitle": "Achievements",
+    "contactEyebrow": "GET IN TOUCH",
+    "contactTitle": "Let's Connect & Create Something Meaningful.",
+    "contactDescription": "For entry-level opportunities and professional enquiries, please use the contact details below.",
+    "downloadResume": "Download resume",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "sendMessage": "Send an email",
+    "contactDetailsLabel": "Contact details",
+    "contactSocialsLabel": "Professional profiles",
+    "emailActionHint": "Send an email using your default mail application.",
+    "formName": "Full Name",
+    "formEmail": "Email",
+    "formSubject": "Subject",
+    "formMessage": "Message",
+    "formNamePlaceholder": "Your full name",
+    "formEmailPlaceholder": "Your email address",
+    "formSubjectPlaceholder": "What is this about?",
+    "formMessagePlaceholder": "Write your message",
+    "formSubmit": "Send message",
+    "formHint": "Your default mail app will open with the message ready to send.",
+    "footerNote": "Portfolio content is maintained in portfolio.json."
+  },
+  "education": [
+    {
+      "institution": "Sree Saraswathi Thyagaraja College (Autonomous)",
+      "location": "Pollachi",
+      "program": "Bachelor of Science in Computer Science",
+      "period": "2024 - 2027 (Expected)",
+      "result": "7.4 CGPA"
+    },
+    {
+      "institution": "VRT Government Girls Higher Secondary School",
+      "location": "Anaimalai",
+      "program": "Higher Secondary Certificate (HSC)",
+      "period": "2023 - 2024",
+      "result": "69%"
+    },
+    {
+      "institution": "R.V.S. Matriculation Higher Secondary School",
+      "location": "Reddiarmadam",
+      "program": "Secondary School Leaving Certificate (SSLC)",
+      "period": "2021 - 2022",
+      "result": "78.2%"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": ["Python"]
+    },
+    {
+      "category": "Frontend Development",
+      "items": ["HTML5", "CSS3", "JavaScript", "Responsive Web Design"]
+    },
+    {
+      "category": "Backend Development",
+      "items": ["Node.js", "Express.js"]
+    },
+    {
+      "category": "Databases",
+      "items": ["MySQL"]
+    },
+    {
+      "category": "API Development",
+      "items": ["RESTful API Design and Development"]
+    },
+    {
+      "category": "Tools & Platforms",
+      "items": ["GitHub", "Visual Studio Code (VS Code)", "Vercel", "Render"]
+    }
+  ],
+  "technicalAreas": ["Web Development", "Digital Marketing", "Technical Documentation", "UI/UX Design"],
+  "projects": [
+    {
+      "name": "Expense Tracker",
+      "period": "January 2026 - April 2026",
+      "summary": "Developed a web-based application to record, categorise and manage daily expenses using HTML, CSS, JavaScript and JSON.",
+      "objective": "Record, categorise and manage daily expenses.",
+      "details": [
+        "Implemented a login page for user access and category-based recording of daily expenses.",
+        "Managed application data in JSON format."
+      ],
+      "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
+      "thumbnail": null,
+      "githubUrl": null,
+      "liveUrl": "https://expense-tracker-4j1o.onrender.com/login.html"
+    },
+    {
+      "name": "Sound Provider Service",
+      "period": "August 2026 - November 2026",
+      "summary": "Developed a service management web application for sound provider services covering customer booking, employee management and billing.",
+      "objective": "Support sound provider service workflows for customer booking, employee management and billing.",
+      "details": [
+        "Built a dynamic website frontend using HTML, CSS, JavaScript and Bootstrap.",
+        "Implemented backend functionality using PHP, Node.js and MySQL.",
+        "Currently implementing an API to further improve the functionality of the website."
+      ],
+      "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap", "PHP", "Node.js", "MySQL"],
+      "thumbnail": null,
+      "githubUrl": null,
+      "liveUrl": "https://sound-provider-service.onrender.com/"
+    }
+  ],
+  "certifications": [
+    { "name": "The Joy of Computing Using Python", "provider": "NPTEL", "date": null, "image": null, "credentialUrl": null },
+    { "name": "Data Science with Python", "provider": "Wipro TalentNext", "detail": "Digital Skills Readiness Programs, 2026", "date": null, "image": null, "credentialUrl": null },
+    { "name": "Digital Marketing", "provider": "EduSkills Academy", "detail": "8-Week Virtual Internship, 2026", "date": null, "image": null, "credentialUrl": null },
+    { "name": "Cloud Computing", "provider": "Infosys", "date": null, "image": null, "credentialUrl": null },
+    { "name": "HTML and CSS (Tamil)", "provider": "HCL GUVI", "date": null, "image": null, "credentialUrl": null },
+    { "name": "Encryption at Rest", "provider": "MongoDB", "date": null, "image": null, "credentialUrl": null }
+  ],
+  "publications": [
+    {
+      "type": "Book chapter",
+      "title": "Emerging Artificial Intelligence Technologies",
+      "author": "Suhana M",
+      "bookTitle": "Emerging Technologies in Computer Science: AI, IoT, Networking and Programming",
+      "publisher": "IoT Academy",
+      "date": "October 2026",
+      "isbn": "978-93-48990-79-2",
+      "description": "The chapter explores emerging AI technologies, recent developments, applications and future directions in Artificial Intelligence.",
+      "url": null
+    }
+  ],
+  "conferencePresentations": [
+    {
+      "title": "Digital Education and E-Learning",
+      "venue": "AJK College, Coimbatore"
+    },
+    {
+      "title": "ChatGPT and Generative AI",
+      "venue": "Sree Saraswathi Thyagaraja College (Autonomous), Pollachi"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Pragathi '25 Career Mapping Programme",
+      "description": "Participated in the Pragathi '25 Career Mapping Programme.",
+      "date": "2025"
+    }
+  ],
+  "languages": ["Tamil", "English"],
+  "hobbies": ["Reading Books & Poetry", "Drawing & Sketching", "Listening to Music"]
+}
